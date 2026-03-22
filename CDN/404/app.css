@@ -1,0 +1,33 @@
+html, body {
+    padding: 0;
+    margin: 0;
+}
+
+div {
+    height: 100%;
+}
+
+span {
+    font-size: x-large;
+}
+
+h1 {
+    font-size: 5rem;
+    font-weight: 900;
+    margin: 1rem 0 0 0;
+}
+
+p {
+    font-size: x-large;
+}
+
+p, a, h1 {
+    font-family: sans-serif;
+}
+
+.center-div {
+    margin: 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
